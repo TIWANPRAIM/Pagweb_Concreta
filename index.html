@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" conteC:\Users\pablo\OneDrive\Desktop\CLAUDE\Pagina
+    web_Concreta\index.htmlnt="width=device-width, initial-scale=1.0" />
+  <title>Concreta Desarrollos — La Casa de Tu Vida en Nuevo León</title>
+  <meta name="description"
+    content="Constructora con más de 10 años y 4,000+ viviendas en Nuevo León. Fraccionamientos privados con amenidades premium en Apodaca, García y Ciénega de Flores." />
+  <meta property="og:title" content="Concreta Desarrollos" />
+  <meta property="og:description"
+    content="Construimos tu futuro en Nuevo León. Fraccionamientos privados con diseño y comunidad." />
+  <meta property="og:type" content="website" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Inter:wght@300;400;500;600&family=Bebas+Neue&display=swap"
+    rel="stylesheet" />
+
+  <!-- Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- GLightbox -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+  <!-- Popup -->
+  <link rel="stylesheet" href="css/popup.css" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/hero.css" />
+  <link rel="stylesheet" href="css/sections.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+
+<body>
+
+  <!-- ===== NAV ===== -->
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav-logo">
+      <img
+        src="https://concretadesarrollos.com/wp-content/uploads/2024/03/logotipo-concreta-desarrollos-constructora-blanco.png"
+        alt="Concreta Desarrollos" id="nav-logo-img"
+        onerror="this.style.display='none';document.getElementById('nav-logo-text').style.display='block';" />
+      <span id="nav-logo-text" style="display:none;">CONCRETA</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#desarrollos">Desarrollos</a></li>
+      <li><a href="#proceso">Proceso</a></li>
+      <li><a href="#equipo">Equipo</a></li>
+      <li><a href="#galeria">Galería</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="tel:+528128740060" class="nav-phone"
+        style="font-size:0.8rem;font-weight:600;transition:color 0.4s ease;">(81) 2874-0060</a>
+      <a href="https://wa.me/528128740060" class="btn btn-gold" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== MOBILE NAV ===== -->
+  <div class="nav-mobile" id="nav-mobile" role="dialog" aria-modal="true">
+    <button id="close-mobile"
+      style="position:absolute;top:1.5rem;right:1.5rem;background:none;border:none;color:var(--text-primary);font-size:1.75rem;cursor:pointer;line-height:1;"
+      aria-label="Cerrar menú">✕</button>
+    <a href="#nosotros" class="mobile-link">Nosotros</a>
+    <a href="#desarrollos" class="mobile-link">Desarrollos</a>
+    <a href="#proceso" class="mobile-link">Proceso</a>
+    <a href="#equipo" class="mobile-link">Equipo</a>
+    <a href="#galeria" class="mobile-link">Galería</a>
+    <a href="#contacto" class="mobile-link">Contacto</a>
+    <a href="https://wa.me/528128740060" class="btn btn-gold" target="_blank" rel="noopener"
+      style="margin-top:1rem;">WhatsApp</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-video-wrap">
+      <video autoplay muted loop playsinline aria-hidden="true"
+        poster="https://concretadesarrollos.com/wp-content/uploads/2024/03/portada-vistas-mitras-garcia.jpg">
+        <source src="assets/video/video-header.mp4" type="video/mp4" />
+      </video>
+    </div>
+    <div class="hero-noise" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-label">
+        <div class="hero-label-line"></div>
+        <span>San Nicolás de los Garza, N.L.</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line">LA CASA</span>
+        <span class="line">DE TU VIDA.</span>
+      </h1>
+      <div class="hero-gold-line"></div>
+      <p class="hero-subtitle">
+        Donde los sueños se construyen.<br>
+        Más de 10 años y 4,000 familias nos respaldan en Nuevo León.
+      </p>
+      <div class="hero-ctas">
+        <a href="#desarrollos" class="btn btn-gold">Ver Desarrollos</a>
+        <a href="#contacto" class="btn btn-ghost-white">Hablar con un asesor</a>
+      </div>
+    </div>
+    <div class="hero-scroll" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero-scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== STATS ===== -->
+  <section class="stats" id="stats" aria-label="Estadísticas">
+    <div class="stats-grid">
+      <div class="stat-item">
+        <span class="stat-number" data-count="10" data-suffix="+">0</span>
+        <span class="stat-label">Años de experiencia</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="4000" data-suffix="+">0</span>
+        <span class="stat-label">Viviendas construidas</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="3">0</span>
+        <span class="stat-label">Desarrollos activos</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-number" data-count="5">0</span>
+        <span class="stat-label">Asesoras especializadas</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NOSOTROS ===== -->
+  <section class="nosotros" id="nosotros">
+    <div class="container">
+      <div class="nosotros-grid">
+        <div class="nosotros-image-wrap">
+          <!-- Familia feliz frente a su nuevo hogar -->
+          <img src="assets/images/nosotros-familia.jpg"
+            onerror="this.src='https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=800&q=80&auto=format&fit=crop'"
+            alt="Concreta Desarrollos — Rinconada Colonial, Apodaca" loading="lazy" />
+          <div class="nosotros-image-accent"></div>
+        </div>
+        <div class="nosotros-content">
+          <span class="label">Nuestra empresa</span>
+          <h2 class="section-title">Construimos<br>la casa de tu vida.</h2>
+          <div class="gold-line"></div>
+          <p class="section-subtitle">
+            En Concreta Desarrollos creemos que cada hogar es el reflejo de los sueños de tu familia.
+            Llevamos más de <strong>10 años</strong> construyendo en Nuevo León, con más de
+            <strong>4,000 viviendas entregadas</strong> y el compromiso de ofrecerte espacios modernos,
+            seguros y llenos de vida en fraccionamientos privados con amenidades.
+          </p>
+          <div class="nosotros-values">
+            <div class="value-item">
+              <h4>Innovación en Diseño</h4>
+              <p>Espacios modernos e inspiradores que superan las expectativas de tu familia.</p>
+            </div>
+            <div class="value-item">
+              <h4>Seguridad y Privacidad</h4>
+              <p>Fraccionamientos cerrados con caseta de vigilancia y acceso controlado 24/7.</p>
+            </div>
+            <div class="value-item">
+              <h4>Comunidad y Vida</h4>
+              <p>Amenidades diseñadas para fomentar la convivencia y el bienestar familiar.</p>
+            </div>
+            <div class="value-item">
+              <h4>Amplia Experiencia</h4>
+              <p>Más de 10 años y 4,000 viviendas construidas nos respaldan en cada proyecto.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DESARROLLOS ===== -->
+  <section class="desarrollos" id="desarrollos">
+    <div class="container">
+      <span class="label">Nuestros Proyectos</span>
+      <h2 class="section-title">Desarrollos en venta</h2>
+      <div class="gold-line"></div>
+      <div class="desarrollos-filter">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="disponible">Disponible</button>
+        <button class="filter-btn" data-filter="preventa">Preventa</button>
+      </div>
+      <div class="desarrollos-grid">
+
+        <article class="project-card" data-status="disponible">
+          <img class="project-card-img" loading="lazy" src="assets/images/proyectos/cerradas-render.jpg"
+            onerror="this.src='https://concretadesarrollos.com/wp-content/uploads/2024/03/portada-rinconada-colonial-apodaca.jpg'"
+            alt="Cerradas de Rinconada" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-content">
+            <span class="project-card-badge">Disponible</span>
+            <h3>Cerradas de Rinconada</h3>
+            <p class="project-card-location">📍 Apodaca, Nuevo León</p>
+            <p class="project-card-price">Desde $3,500,000 MXN</p>
+            <a href="desarrollos/cerradas-de-rinconada.html" class="project-card-cta">Ver desarrollo</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-status="disponible">
+          <img class="project-card-img" loading="lazy" src="assets/images/proyectos/vistas-render.jpg"
+            onerror="this.src='https://concretadesarrollos.com/wp-content/uploads/2024/03/portada-vistas-mitras-garcia.jpg'"
+            alt="Vistas de las Mitras" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-content">
+            <span class="project-card-badge">Disponible</span>
+            <h3>Vistas de las Mitras</h3>
+            <p class="project-card-location">📍 García, Nuevo León</p>
+            <p class="project-card-price">Desde $720,000 MXN</p>
+            <a href="desarrollos/vistas-de-las-mitras.html" class="project-card-cta">Ver desarrollo</a>
+          </div>
+        </article>
+
+        <article class="project-card" data-status="preventa">
+          <img class="project-card-img" loading="lazy" src="assets/images/proyectos/alcala-render.jpg"
+            onerror="this.src='https://concretadesarrollos.com/wp-content/uploads/2024/04/fraccioamiento-villasdealcala-cienega.jpg'"
+            alt="Villas de Alcalá" />
+          <div class="project-card-overlay"></div>
+          <div class="project-card-content">
+            <span class="project-card-badge"
+              style="background:transparent;color:var(--accent-sky);border:1px solid var(--accent-sky);">Preventa</span>
+            <h3>Villas de Alcalá</h3>
+            <p class="project-card-location">📍 Ciénega de Flores, N.L.</p>
+            <p class="project-card-price">Precio en preventa</p>
+            <a href="desarrollos/villas-de-alcala.html" class="project-card-cta">Ver desarrollo</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESO ===== -->
+  <section class="proceso" id="proceso">
+    <div class="container">
+      <span class="label">Cómo trabajamos</span>
+      <h2 class="section-title">Tu camino a casa,<br>paso a paso.</h2>
+      <div class="gold-line"></div>
+      <div class="proceso-steps" style="position:relative;">
+        <div class="proceso-track"></div>
+        <div class="proceso-line-fill" id="proceso-line-fill"></div>
+        <div class="paso">
+          <span class="paso-num">01</span>
+          <div class="paso-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" />
+            </svg>
+          </div>
+          <h4>Asesoría</h4>
+          <p>Conocemos tus necesidades y te presentamos el desarrollo ideal para tu familia.</p>
+        </div>
+        <div class="paso">
+          <span class="paso-num">02</span>
+          <div class="paso-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M9 12h3.75M9 15h3.75M9 18h3.75m3 .75H18a2.25 2.25 0 002.25-2.25V6.108c0-1.135-.845-2.098-1.976-2.192a48.424 48.424 0 00-1.123-.08m-5.801 0c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 00.75-.75 2.25 2.25 0 00-.1-.664m-5.8 0A2.251 2.251 0 0113.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m0 0H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V9.375c0-.621-.504-1.125-1.125-1.125H8.25zM6.75 12h.008v.008H6.75V12zm0 3h.008v.008H6.75V15zm0 3h.008v.008H6.75V18z" />
+            </svg>
+          </div>
+          <h4>Proyecto</h4>
+          <p>Seleccionas el modelo de vivienda y gestionamos tu financiamiento juntos.</p>
+        </div>
+        <div class="paso">
+          <span class="paso-num">03</span>
+          <div class="paso-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" />
+            </svg>
+          </div>
+          <h4>Construcción</h4>
+          <p>Seguimiento puntual de obra con estándares de calidad garantizados.</p>
+        </div>
+        <div class="paso">
+          <span class="paso-num">04</span>
+          <div class="paso-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M15.75 5.25a3 3 0 013 3m3 0a6 6 0 01-7.029 5.912c-.563-.097-1.159.026-1.563.43L10.5 17.25H8.25v2.25H6v2.25H2.25v-2.818c0-.597.237-1.17.659-1.591l6.499-6.499c.404-.404.527-1 .43-1.563A6 6 0 1121.75 8.25z" />
+            </svg>
+          </div>
+          <h4>Entrega</h4>
+          <p>Recibe las llaves de tu hogar y el respaldo postventa de Concreta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AMENIDADES ===== -->
+  <section class="amenidades" id="amenidades">
+    <div class="container">
+      <span class="label">Lo que incluye tu comunidad</span>
+      <h2 class="section-title">Amenidades que<br>hacen la diferencia.</h2>
+      <div class="gold-line"></div>
+      <div class="amenidades-grid">
+        <div class="amenidad-item">
+          <div class="amenidad-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" />
+            </svg>
+          </div>
+          <h4>Palapa</h4>
+        </div>
+        <div class="amenidad-item">
+          <div class="amenidad-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9" />
+              <path d="M12 3v18M3.6 9h16.8M3.6 15h16.8" />
+            </svg>
+          </div>
+          <h4>Cancha de Fútbol</h4>
+        </div>
+        <div class="amenidad-item">
+          <div class="amenidad-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M12 8.25v-1.5m0 1.5c-1.355 0-2.697.056-4.024.166C6.845 8.51 6 9.473 6 10.608v2.513m6-4.871c1.355 0 2.697.056 4.024.166C17.155 8.51 18 9.473 18 10.608v2.513M15 8.25v-1.5M6 10.608v4.131M18 10.608v4.131M6 18.75h12M9 21l-1.5-1.5M15 21l1.5-1.5" />
+            </svg>
+          </div>
+          <h4>Área de Juegos</h4>
+        </div>
+        <div class="amenidad-item">
+          <div class="amenidad-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" />
+            </svg>
+          </div>
+          <h4>Fraccionamiento Privado</h4>
+        </div>
+        <div class="amenidad-item">
+          <div class="amenidad-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+              <path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+            </svg>
+          </div>
+          <h4>Seguridad 24h</h4>
+        </div>
+        <div class="amenidad-item">
+          <div class="amenidad-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z" />
+            </svg>
+          </div>
+          <h4>Áreas Verdes</h4>
+        </div>
+        <div class="amenidad-item">
+          <div class="amenidad-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12" />
+            </svg>
+          </div>
+          <h4>Estacionamiento</h4>
+        </div>
+        <div class="amenidad-item">
+          <div class="amenidad-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-4.5 0m3.75 2.383a14.406 14.406 0 01-3 0M14.25 18v-.192c0-.983.658-1.823 1.508-2.316a7.5 7.5 0 10-7.517 0c.85.493 1.509 1.333 1.509 2.316V18" />
+            </svg>
+          </div>
+          <h4>Iluminación LED</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EQUIPO ===== -->
+  <section class="equipo" id="equipo">
+    <div class="container">
+      <span class="label">Nuestro equipo</span>
+      <h2 class="section-title">Asesoras que te<br>acompañan siempre.</h2>
+      <div class="gold-line"></div>
+      <div class="equipo-grid">
+
+        <div class="asesor-card">
+          <div class="asesor-photo-wrap">
+            <img src="assets/images/equipo/rosario-otero.jpg" alt="Rosario Otero" loading="lazy" />
+          </div>
+          <div class="asesor-info">
+            <h4>Rosario Otero</h4>
+            <span>Asesora Inmobiliaria</span>
+            <a href="https://wa.me/528128740060?text=Hola%20Rosario,%20me%20interesa%20un%20desarrollo%20de%20Concreta"
+              class="asesor-wa" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Contactar
+            </a>
+          </div>
+        </div>
+
+        <div class="asesor-card">
+          <div class="asesor-photo-wrap">
+            <img src="assets/images/equipo/anabel-gonzalez.jpg" alt="Anabel González" loading="lazy" />
+          </div>
+          <div class="asesor-info">
+            <h4>Anabel González</h4>
+            <span>Asesora Inmobiliaria</span>
+            <a href="https://wa.me/528128740060?text=Hola%20Anabel,%20me%20interesa%20un%20desarrollo%20de%20Concreta"
+              class="asesor-wa" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Contactar
+            </a>
+          </div>
+        </div>
+
+        <div class="asesor-card">
+          <div class="asesor-photo-wrap">
+            <img src="assets/images/equipo/karla-infante.jpg" alt="Karla Infante" loading="lazy" />
+          </div>
+          <div class="asesor-info">
+            <h4>Karla Infante</h4>
+            <span>Asesora Inmobiliaria</span>
+            <a href="https://wa.me/528128740060?text=Hola%20Karla,%20me%20interesa%20un%20desarrollo%20de%20Concreta"
+              class="asesor-wa" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Contactar
+            </a>
+          </div>
+        </div>
+
+        <div class="asesor-card">
+          <div class="asesor-photo-wrap">
+            <img src="assets/images/equipo/adriana-sanchez.jpg" alt="Adriana Sánchez" loading="lazy" />
+          </div>
+          <div class="asesor-info">
+            <h4>Adriana Sánchez</h4>
+            <span>Asesora Inmobiliaria</span>
+            <a href="https://wa.me/528128740060?text=Hola%20Adriana,%20me%20interesa%20un%20desarrollo%20de%20Concreta"
+              class="asesor-wa" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Contactar
+            </a>
+          </div>
+        </div>
+
+        <div class="asesor-card">
+          <div class="asesor-photo-wrap">
+            <img src="assets/images/equipo/ilda-elizalde.jpg" alt="Ilda Elizalde" loading="lazy" />
+          </div>
+          <div class="asesor-info">
+            <h4>Ilda Elizalde</h4>
+            <span>Asesora Inmobiliaria</span>
+            <a href="https://wa.me/528128740060?text=Hola%20Ilda,%20me%20interesa%20un%20desarrollo%20de%20Concreta"
+              class="asesor-wa" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Contactar
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALERIA ===== -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <span class="label">Galería</span>
+      <h2 class="section-title">Nuestros desarrollos<br>en imágenes.</h2>
+      <div class="gold-line"></div>
+      <div class="galeria-filter">
+        <button class="filter-btn active" data-gal="all">Todos</button>
+        <button class="filter-btn" data-gal="exteriores">Exteriores</button>
+        <button class="filter-btn" data-gal="interiores">Interiores</button>
+        <button class="filter-btn" data-gal="amenidades">Amenidades</button>
+      </div>
+      <div class="galeria-grid">
+        <!-- Fotos de alta calidad de Concreta Desarrollos -->
+        <a href="assets/images/proyectos/cerradas-render.jpg" class="galeria-item glightbox" data-gal="exteriores"
+          data-gallery="concreta" data-description="Cerradas de Rinconada — Apodaca, N.L.">
+          <img src="assets/images/proyectos/cerradas-render.jpg"
+            onerror="this.src='https://concretadesarrollos.com/wp-content/uploads/2024/03/portada-rinconada-colonial-apodaca.jpg'"
+            alt="Cerradas de Rinconada" loading="lazy" />
+          <div class="galeria-item-overlay"><svg viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+            </svg></div>
+        </a>
+        <a href="assets/images/proyectos/vistas-render.jpg" class="galeria-item glightbox" data-gal="exteriores"
+          data-gallery="concreta" data-description="Vistas de las Mitras — García, N.L.">
+          <img src="assets/images/proyectos/vistas-render.jpg"
+            onerror="this.src='https://concretadesarrollos.com/wp-content/uploads/2024/03/portada-vistas-mitras-garcia.jpg'"
+            alt="Vistas de las Mitras" loading="lazy" />
+          <div class="galeria-item-overlay"><svg viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+            </svg></div>
+        </a>
+        <a href="assets/images/proyectos/alcala-render.jpg" class="galeria-item glightbox" data-gal="exteriores"
+          data-gallery="concreta" data-description="Villas de Alcalá — Ciénega de Flores, N.L.">
+          <img src="assets/images/proyectos/alcala-render.jpg"
+            onerror="this.src='https://concretadesarrollos.com/wp-content/uploads/2024/04/fraccioamiento-villasdealcala-cienega.jpg'"
+            alt="Villas de Alcalá" loading="lazy" />
+          <div class="galeria-item-overlay"><svg viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+            </svg></div>
+        </a>
+        <!-- Fotos complementarias de interiores/amenidades (Unsplash con estilo que combina) -->
+        <a href="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200&q=90"
+          class="galeria-item glightbox" data-gal="interiores" data-gallery="concreta"
+          data-description="Interiores — Sala y comedor">
+          <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600&q=80&auto=format"
+            alt="Sala interior" loading="lazy" />
+          <div class="galeria-item-overlay"><svg viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+            </svg></div>
+        </a>
+        <a href="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1200&q=90" class="galeria-item glightbox"
+          data-gal="interiores" data-gallery="concreta" data-description="Cocina — Acabados modernos">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80&auto=format"
+            alt="Cocina moderna" loading="lazy" />
+          <div class="galeria-item-overlay"><svg viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+            </svg></div>
+        </a>
+        <a href="https://images.unsplash.com/photo-1575517111839-3a3843ee7f5d?w=1200&q=90"
+          class="galeria-item glightbox" data-gal="amenidades" data-gallery="concreta"
+          data-description="Amenidades — Áreas comunes y convivencia">
+          <img src="https://images.unsplash.com/photo-1575517111839-3a3843ee7f5d?w=600&q=80&auto=format"
+            alt="Amenidades" loading="lazy" />
+          <div class="galeria-item-overlay"><svg viewBox="0 0 24 24" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607zM10.5 7.5v6m3-3h-6" />
+            </svg></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CALCULADORA ===== -->
+  <section class="calculadora" id="calculadora">
+    <div class="container">
+      <span class="label">Herramienta financiera</span>
+      <h2 class="section-title">Calcula tu<br>inversión hoy.</h2>
+      <div class="gold-line"></div>
+      <div class="calc-wrap">
+        <div class="calc-controls">
+          <div class="calc-field">
+            <label>Precio del inmueble <strong id="lbl-precio">$1,500,000</strong></label>
+            <input type="range" id="calc-precio" min="500000" max="5000000" step="50000" value="1500000"
+              aria-label="Precio del inmueble" />
+          </div>
+          <div class="calc-field">
+            <label>Enganche <strong id="lbl-enganche">20%</strong></label>
+            <input type="range" id="calc-enganche" min="10" max="50" step="1" value="20"
+              aria-label="Porcentaje de enganche" />
+          </div>
+          <div class="calc-field">
+            <label>Plazo del crédito <strong id="lbl-plazo">20 años</strong></label>
+            <input type="range" id="calc-plazo" min="5" max="30" step="1" value="20" aria-label="Plazo en años" />
+          </div>
+          <div class="calc-field">
+            <label>Tasa de interés anual <strong id="lbl-tasa">10.0%</strong></label>
+            <input type="range" id="calc-tasa" min="8" max="18" step="0.5" value="10"
+              aria-label="Tasa de interés anual" />
+          </div>
+        </div>
+        <div class="calc-result">
+          <h3>Estimación de pago</h3>
+          <div class="calc-output-item">
+            <div class="output-label">Enganche total</div>
+            <div class="output-value" id="out-enganche">$300,000</div>
+          </div>
+          <div class="calc-output-item">
+            <div class="output-label">Monto del crédito</div>
+            <div class="output-value" id="out-credito">$1,200,000</div>
+          </div>
+          <div class="calc-output-item">
+            <div class="output-label">Mensualidad estimada</div>
+            <div class="output-value" id="out-mensualidad">$11,580</div>
+          </div>
+          <div class="calc-output-item">
+            <div class="output-label">Total a pagar</div>
+            <div class="output-value" id="out-total">$3,079,200</div>
+          </div>
+          <a href="https://wa.me/528128740060?text=Hola,%20quiero%20hablar%20con%20un%20asesor%20sobre%20financiamiento"
+            class="btn btn-gold" target="_blank" rel="noopener">Hablar con un asesor →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MAPA ===== -->
+  <section class="mapa" id="mapa" aria-label="Mapa de desarrollos">
+    <div class="mapa-wrap">
+      <div class="mapa-sidebar">
+        <h3>Ubicaciones</h3>
+        <div class="mapa-location active" onclick="setMap(this, 'rinconada')">
+          <h4>Cerradas de Rinconada</h4>
+          <p>Apodaca, Nuevo León</p>
+        </div>
+        <div class="mapa-location" onclick="setMap(this, 'mitras')">
+          <h4>Vistas de las Mitras</h4>
+          <p>García, Nuevo León</p>
+        </div>
+        <div class="mapa-location" onclick="setMap(this, 'alcala')">
+          <h4>Villas de Alcalá</h4>
+          <p>Ciénega de Flores, N.L.</p>
+        </div>
+      </div>
+      <iframe id="mapa-frame" class="mapa-iframe" loading="lazy" allowfullscreen
+        referrerpolicy="no-referrer-when-downgrade"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3592.867!2d-100.18!3d25.78!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86629fc6b5d1d1a9%3A0x0!2zQXBvZGFjYSwgTi5MLg!5e0!3m2!1ses!2smx!4v1"
+        title="Mapa Cerradas de Rinconada">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <span class="label">Hablemos</span>
+      <h2 class="section-title">Comienza tu camino<br>a casa hoy.</h2>
+      <div class="gold-line"></div>
+      <div class="contacto-grid">
+        <div class="contacto-info">
+          <h3>Estamos para ayudarte</h3>
+          <p>Nuestras asesoras especializadas están listas para guiarte en cada paso del proceso. Desde elegir el
+            desarrollo ideal hasta gestionar tu financiamiento con INFONAVIT, FOVISSSTE o crédito bancario.</p>
+          <div class="contacto-detail">
+            <div class="contacto-detail-item">
+              <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+              <div>
+                <div class="detail-label">Dirección</div>
+                <div class="detail-value">López Rayón 202 Norte, Centro, San Nicolás de los Garza, N.L.</div>
+              </div>
+            </div>
+            <div class="contacto-detail-item">
+              <svg viewBox="0 0 24 24" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
+              </svg>
+              <div>
+                <div class="detail-label">WhatsApp</div>
+                <div class="detail-value">(81) 2874-0060</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-nombre">Nombre completo</label>
+              <input type="text" id="cf-nombre" name="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-telefono">Teléfono</label>
+              <input type="tel" id="cf-telefono" name="telefono" placeholder="(81) 0000-0000" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="cf-email">Correo electrónico</label>
+            <input type="email" id="cf-email" name="email" placeholder="tucorreo@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="cf-desarrollo">Desarrollo de interés</label>
+            <select id="cf-desarrollo" name="desarrollo">
+              <option value="">Selecciona un desarrollo</option>
+              <option value="Cerradas de Rinconada">Cerradas de Rinconada</option>
+              <option value="Vistas de las Mitras">Vistas de las Mitras</option>
+              <option value="Villas de Alcalá">Villas de Alcalá</option>
+              <option value="Información general">Información general</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cf-mensaje">Mensaje</label>
+            <textarea id="cf-mensaje" name="mensaje" placeholder="¿En qué te podemos ayudar?"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold">Enviar mensaje →</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img
+            src="https://concretadesarrollos.com/wp-content/uploads/2024/03/logotipo-concreta-desarrollos-constructora-blanco.png"
+            alt="Concreta Desarrollos" style="height:40px;margin-bottom:1rem;" onerror="this.style.display='none';" />
+          <p>Construimos la casa de tu vida en Nuevo León.<br>Más de 10 años de experiencia, más de 4,000 familias
+            satisfechas.<br><br>Ignacio López Rayón 202 Norte, Centro,<br>San Nicolás de los Garza, N.L.</p>
+          <div class="footer-social">
+            <!-- Facebook -->
+            <a href="https://facebook.com/concretadesarrollos" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </a>
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/concretadesarrollos" target="_blank" rel="noopener" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+              </svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/528128740060" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+              </svg>
+            </a>
+            <!-- TikTok -->
+            <a href="#" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16">
+                <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Desarrollos</h4>
+          <ul>
+            <li><a href="desarrollos/cerradas-de-rinconada.html">Cerradas de Rinconada</a></li>
+            <li><a href="desarrollos/vistas-de-las-mitras.html">Vistas de las Mitras</a></li>
+            <li><a href="desarrollos/villas-de-alcala.html">Villas de Alcalá</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#proceso">Proceso</a></li>
+            <li><a href="#equipo">Equipo</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#calculadora">Calculadora</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+528128740060">(81) 2874-0060</a></li>
+            <li><a href="https://wa.me/528128740060" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="#contacto">Formulario</a></li>
+            <li><a href="#mapa">Ubicación</a></li>
+            <li><a href="https://facebook.com/concretadesarrollos" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2024 Concreta Desarrollos. Todos los derechos reservados.</span>
+        <span>San Nicolás de los Garza, Nuevo León, México</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOAT ===== -->
+  <a href="https://wa.me/528128740060" class="whatsapp-float" target="_blank" rel="noopener"
+    aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path
+        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+    </svg>
+  </a>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="js/calculator.js"></script>
+  <script src="js/popup.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
